@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block title %}About{% endblock %}
+
+{% block main %}
+
+<div class="card bg-light-green p-4 shadow">
+    <h2 class="fw-bold text-center mb-3">About This Project</h2>
+
+    <p class="lead">
+        This web application predicts the <strong>Battery Drop Percentage</strong> for an electric scooter or e-bike ride.
+        The goal is to help riders understand how different factors—like distance, speed, temperature, and rider weight—
+        affect battery consumption.
+    </p>
+
+    <hr>
+
+    <h4 class="fw-bold">How the Model Works</h4>
+    <ul>
+        <li>Inputs: Ride Distance (km), Avg Speed (km/h), Temperature (°C), Rider Weight (kg)</li>
+        <li>Preprocessed using <strong>StandardScaler</strong> (optional depending on your training setup)</li>
+        <li>Trained using a <strong>Machine Learning Regression Model</strong></li>
+        <li>The trained model was saved as <strong>model.pkl</strong></li>
+        <li>Flask loads this model to perform real-time predictions</li>
+    </ul>
+
+    <hr>
+
+    <h4 class="fw-bold">Purpose of the Project</h4>
+    <p>
+        This project demonstrates a full end-to-end ML deployment pipeline:
+    </p>
+    <ul>
+        <li>Training a model in Python</li>
+        <li>Saving the trained model</li>
+        <li>Building a user-friendly web interface with Flask + Bootstrap</li>
+        <li>Performing real-time predictions in a clean and modern UI</li>
+    </ul>
+
+    <p class="mt-3">
+        Built to promote sustainable and eco-friendly electric mobility.
+    </p>
+</div>
+
+{% endblock %}

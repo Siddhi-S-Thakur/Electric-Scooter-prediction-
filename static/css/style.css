@@ -1,0 +1,30 @@
+/* Soft eco-friendly green background */
+body {
+    background: #e9f7ec;
+}
+
+/* Green-themed card */
+.bg-light-green {
+    background: #d8f3dc !important;
+    border-radius: 16px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #2d6a4f !important;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #ffffff !important;
+}
+
+/* Buttons */
+.btn-success {
+    background-color: #40916c !important;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #2d6a4f !important;
+}

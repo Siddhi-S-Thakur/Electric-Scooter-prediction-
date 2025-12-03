@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}Prediction Result{% endblock %}
+{% block main %}
+
+<div class="card shadow p-4 bg-light-green text-dark">
+    <h2 class="text-center fw-bold">Prediction Result</h2>
+
+    <h1 class="text-success text-center fw-bold my-4">{{ result }}%</h1>
+
+    <div class="mx-auto" style="width: 320px;">
+        <canvas id="batteryChart"></canvas>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+var ctx = document.getElementById('batteryChart');
+
+var used = {{ result }};
+var remaining = 100 - used;
+
+new Chart(ctx, {
+    type: 'pie',    // <<--- changed from donut to pie
+    data: {
+        labels: ['Battery Used', 'Battery Remaining'],
+        datasets: [{
+            data: [used, remaining],
+            borderWidth: 1
+        }]
+    }
+});
+</script>
+{% endblock %}
